@@ -258,12 +258,57 @@ int main() {
             "4. Thursday \n"
             "5. Friday \n"
             "6. Saturday \n"
-            "7. Sunday \n"
             "Enter today's day: "<< endl;
     cin >> day;
     cout << "Enter the number of days elapsed: ";
     cin >> dayE;
-    futureDay = day + dayE;
-    cout << "Today is "<<day;
-    cout << " and the future day is "<<futureDay<< endl;
+    futureDay = (day + dayE);
+    switch (day) {
+        case 0:
+            cout<<"Today is day is Sunday ";
+            break;
+        case 1:
+            cout<<"Today is Monday ";
+            break;
+        case 2:
+            cout<<"Today is Tuesday ";
+            break;
+        case 3:
+            cout<<"Today is Wednesday ";
+            break;
+        case 4:
+            cout<<"Today is Thursday ";
+            break;
+        case 5:
+            cout<<"Today is Friday ";
+            break;
+        case 6:
+            cout<<"Today is Saturday ";
+            break;
+        default:
+            cout<<"Invalid Input ";
+    }
+    switch (futureDay) {
+        case 0:
+            cout<<"and the future day is Sunday";
+            break;
+            case 1:
+            cout<<"and the future day is Monday";
+            break;
+            case 2:
+            cout<<"and the future day is Tuesday";
+            break;
+            case 3:
+            cout<<"and the future day is Wednesday";
+            break;
+            case 4:
+            cout<<"and the future day is Thursday";
+            break;
+            case 5:
+            cout<<"and the future day is Friday";
+            break;
+            case 6:
+            cout<<"and the future day is Saturday";
+            break;
+    }
 }
